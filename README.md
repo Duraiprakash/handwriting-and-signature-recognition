@@ -1,20 +1,15 @@
-# Unified Handwriting & Signature Flask App
+# Handwriting & Signature Recognition
+
+## Overview
+A Flask-based web application for handwriting detection and signature verification.
 
 ## Features
-- Handwriting Detection: Upload an image to test handwriting analysis (returns mock match/confidence).
-- Signature Verification: Upload reference and test images, get verification result (mock similarity/match).
+- Handwriting detection using image upload
+- Signature verification (mock similarity/confidence)
+- Flask backend
+- HTML frontend
 
-## Setup
-```sh
+## How to Run
+```bash
 pip install -r requirements.txt
 python app.py
-```
-
-App opens at http://localhost:5000
-
-## Project Structure
-- All logic in `modules/`
-- Static files in `static/`
-- One HTML page in `templates/index.html`
-
-You can extend the backend logic with real ML models if needed.
